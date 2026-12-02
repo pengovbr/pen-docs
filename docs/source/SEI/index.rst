@@ -2,13 +2,16 @@
 .. figure:: _static/images/titulo_Manual_do_Usuario_do_sei.png
 
 MANUAL DO USUÁRIO SEI 4.0+
-===========================
+==========================
 
-Este manual foi elaborado pela equipe da Diretoria de Informações, Serviços e Sistemas (DTGES). Sua construção foi baseada em documentações de apoio ao uso do SEI, dando destaque à "Cartilha do Usuário do Sistema Eletrônico de Informações (SEI)" elaborada pela Diretoria de Administração e Logística do Ministérios da Gestão e Inovação em Serviços Públicos e ao "Guia Prático do SEI", elaborado pelo Superior Tribunal de Justiça (STJ).
+Este manual foi elaborado pela equipe da Diretoria de Informações, Serviços e Sistemas (DTGES). Sua construção foi baseada em documentações de apoio ao uso do SEI, dando destaque à “Cartilha do Usuário do Sistema Eletrônico de Informações (SEI)”, elaborada pela Diretoria de Administração e Logística do Ministério da Gestão e da Inovação em Serviços Públicos, e ao “Guia Prático do SEI”, elaborado pelo Superior Tribunal de Justiça (STJ).
 
 Este material contempla funcionalidades disponíveis a partir da versão 4.0 do SEI, incluindo evoluções incorporadas nas versões 4.1 e 5.0. Seu objetivo é apresentar aos usuários os recursos e facilidades fornecidos pelo sistema, permitindo uma melhor experiência no uso da ferramenta no dia a dia.
 
 Além disso, este manual está em constante aprimoramento, podendo passar por revisões em função de melhorias de funcionalidades ou ajustes redacionais que tornem o conteúdo mais claro e acessível aos usuários. Todos os servidores fazem parte desse processo e podem contribuir com sugestões sempre que julgarem necessário.
+
+A equipe do PEN construiu este material pensando em você! Desejamos que você aproveite todos os recursos oferecidos pelo SEI e que o sistema possa auxiliá-lo na execução, tramitação, guarda e recuperação das informações do dia a dia.
+
 
 **Departamento de Informações, Serviços e Sistemas de Gestão (DTGES)** / **Coordenação-Geral de Soluções Negociais em Processo Eletrônico (CGESP)**
 
@@ -48,4 +51,5 @@ Sumário
    Acompanhando_e_recuperando_informacoes_de_processos
    Usuario_externo
    Bibliografia
+   Manual_de_login_sso
   
